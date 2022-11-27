@@ -1,0 +1,11 @@
+Some of these [key elements help distinguish Scandinavian architecture](https://www.arch2o.com/scandinavian-architecture/) from other similar styles.
+
+minimalism. Designs tend to be functional and balanced with clean lines and no embellishments.
+natural light. In northern Scandinavia and many of the Nordic countries, sunlight is scarce during the winter months, so it is very important that natural light flows freely through the space. This brightness can be achieved through skylights, glass walls, and open spaces.
+Neutral color scheme. Color palettes tend to be bright and neutral, which helps enhance the natural light in a room.However, colors tend to be soft and warm, and cool and intense colors are rare.
+Relaxing facility. The housing incorporates hygge to bring comfort to the home. You'll notice soft lighting, natural textures, and thick walls and low ceilings that are easy to heat and cool.
+Efficient home mechanic. Scandinavian design emphasizes friendliness to people and the environment. Homes and buildings are equipped with state-of-the-art energy systems that insulate and power homes as efficiently as possible. Older homes are often upgraded as new technology becomes available.
+strange shape. Scandinavian designers and architects are not afraid to experiment with different shapes and silhouettes that can preserve the functionality of a building without sacrificing aesthetics. These shapes help your design stand out from other modern designs.
+Buildings are in harmony with nature. Like modern architects, most Scandinavian architects consider the surrounding landscape and adjust their designs accordingly.
+Bring Nordic architecture into your home
+Northern Europeans have developed an architectural style that blends local old world building and conservation methods with modern techniques and theories. Scandinavian architecture is an architectural style that pays attention to the use of space, seeking to bring comfort and tranquility to every corner. If you want to add a touch of Scandinavian design to your home, paint the walls a soft shade of gray. Next, declutter your home and consider adding soft, cozy and modern furniture. Add neutral soft blankets, textured cushions, candles, and other simple pleasures to complete the makeover.
