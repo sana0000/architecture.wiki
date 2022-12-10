@@ -1,0 +1,6 @@
+what are the characteristics of [islamic patterns](https://www.arch2o.com/meticulous-beauty-islamic-patterns-create-check-tutorials/)? The Nasrid Palaces of the Alhambra in Granada, Spain, date from the 13th to 15th centuries and represent the pinnacle of cultural expression in Al-Andalus or Muslim Spain and classical Islamic civilization in general. Stone, stucco, wood, tile. Many of them are unique and have inspired artists around the world. Among them is Dutch artist M.C. Escher, who sketched the tile design presented here, takes strong geometric inspiration from the Alhambra.
+
+As the first of his six pattern designs for this series, he chose Aricatado, the lively curvy Spanish word for cut tile design. (In Arabic she is called Zillij.) This design is a glimpse of the famous myrtle of the Alhambra, in a glaze of blue, green, ocher, black and white placed along the lower part of the walls of his courtyard. found in large slabs of tiled tiles. The pattern's central motif, the triangular spiral, is now known in Spanish as pallarita (little bird).
+
+The structure of the design is not immediately apparent from the pattern of hundreds of tiles on the wall. However, you can see that its geometry is relatively simple.
+It is 6-fold radially symmetric. Once you understand this, it's not too difficult to reproduce step by step.
